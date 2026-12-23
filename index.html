@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lakshya Kumawat · Dhora</title>
+    <meta
+      name="description"
+      content="Films, live music, campaigns and a little bit of Rajasthan. Lakshya Kumawat’s portfolio from Kuchaman City to IIM Sambalpur."
+    />
+    <meta name="theme-color" content="#ffdfa4" />
+    <link rel="preload" href="yatraone.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="lakshya-rider.webp" as="image" />
+    <link rel="preload" href="dunes.webp" as="image" />
+    <link rel="stylesheet" href="base.css?v=6" />
+    <link rel="stylesheet" href="theme.css?v=6" />
+    <link rel="stylesheet" href="projects.css?v=7" />
+    <script defer src="gallery.js?v=7"></script>
+    <script defer src="interact.js?v=7"></script>
+  </head>
+  <body id="top">
+    <main>
+      <section class="desert" aria-labelledby="greeting">
+        <div class="sand"></div>
+        <div class="sun" aria-hidden="true"></div>
+        <canvas id="air" aria-hidden="true"></canvas>
+        <header class="wrap nav">
+          <a class="brand" href="#top"><img class="rosette" src="portrait.jpg" alt="" width="48" height="48" />Lakshya Kumawat</a>
+          <nav class="links" aria-label="Portfolio">
+            <a href="#work">Work</a>
+            <button data-about>About</button>
+            <a href="Lakshya-Kumawat.pdf?v=6" target="_blank" rel="noopener">Résumé</a>
+          </nav>
+          <a class="hello" href="#contact">Let’s talk</a>
+        </header>
+        <div class="wrap scene">
+          <div class="intro">
+            <p class="place">Kuchaman City, Rajasthan</p>
+            <h1 id="greeting" lang="raj"><span>खम्मा</span> <span>घणी</span></h1>
+            <div class="joke" lang="hi-Latn">
+              <p>Meri Shaadi nhi hui Hai!!!</p>
+              <p>Paani ke bina khud mar jayenge<br />aapko pyaasa kabhi nhi marne denge.</p>
+            </div>
+            <div class="intro-links">
+              <button class="play" id="chokro" aria-label="Play Rajasthani Chokro">
+                <i aria-hidden="true"></i><span>Rajasthani Chokro</span>
+              </button>
+              <a href="#work">My work <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+          <button id="ride" aria-pressed="false" aria-label="Tap the camel to switch between day and night">
+            <span class="halo" aria-hidden="true"></span>
+            <img
+              src="lakshya-rider.webp"
+              alt="Lakshya in a saffron safa carrying a boombox on a decorated camel"
+              fetchpriority="high"
+              width="1190"
+              height="1322"
+            />
+            <span class="hint" aria-hidden="true">Tap me!</span>
+          </button>
+        </div>
+        <div class="selvedge" aria-hidden="true"></div>
+      </section>
+      <section id="work" class="folio" aria-labelledby="menu-title">
+        <header class="wrap menu-head">
+          <h2 id="menu-title">What’s on <em>my plate?</em></h2>
+          <nav class="index" aria-label="Choose a project">
+            <a href="#srijan">Srijan Ek Soch</a>
+            <a href="#harmonix">Harmonix</a>
+            <a href="#modern">Modern Group</a>
+            <a href="#kathesar">Kathesar</a>
+            <a href="#raj-unnati">RAJ-UNNATI</a>
+            <a href="#rajvaani">RajVaani</a>
+            <a href="#rajasthan">Rajasthan ke liye</a>
+          </nav>
+        </header>
+        <div class="trail" aria-hidden="true">
+          <span><img src="lakshya-rider.webp" alt="" /></span>
+        </div>
+        <article class="chapter" id="srijan">
+          <div class="wrap layout">
+            <div class="copy">
+              <img class="logo" loading="lazy" src="work/srijan.webp" alt="Srijan Building Values" />
+              <p class="label">Documentary &amp; campaigns</p>
+              <h3>Srijan Ek Soch</h3>
+              <p>
+                What does a donation look like to the family receiving it? I made four films for Srijan to put
+                those families in front of potential donors.
+              </p>
+              <p>
+                In 80 hours with the communications team, I also built a CSR pitch deck, planned the social
+                calendar and taught fellow interns video editing and AI prompting.
+              </p>
+              <div class="proof">
+                <a href="work/srijan-letter.pdf">CEO’s letter</a
+                ><a href="work/srijan-certificate.pdf">Certificate</a
+                ><button data-photo="meeting" data-caption="Meeting the Srijan team">Team meeting</button>
+              </div>
+            </div>
+            <div class="media reel">
+              <div class="still">
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  poster="work/documentary.webp"
+                  src="work/documentary.mp4"
+                  aria-label="Srijan Ek Soch, full documentary"
+                ></video>
+              </div>
+              <div class="caption">
+                <span>My documentary · 03:02</span
+                ><a href="https://drive.google.com/file/d/14-JJhthcTekjU8lHAkxglOM4NaXMs6QV/view"
+                  >Original film ↗</a
+                >
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="chapter" id="harmonix">
+          <div class="wrap layout">
+            <div class="copy">
+              <p class="label">Live music · IIM Sambalpur</p>
+              <h3>Harmonix</h3>
+              <p>I went on stage to sing. Someone in the crowd brought a “Marry me” poster.</p>
+              <p>
+                I sing and coordinate rehearsals and shows for our institute’s official band. I’ve been
+                performing since 2017, with more than 50 cultural events across Rajasthan.
+              </p>
+              <div class="proof">
+                <a href="https://drive.google.com/drive/folders/1EEYoNXtgyamtl29MYuQTV-jqzpeGR-qx"
+                  >More live performances</a
+                >
+              </div>
+            </div>
+            <div class="media duo trio">
+              <figure>
+                <div class="still">
+                  <video controls playsinline preload="none" poster="work/lakshya-live.webp" src="work/lakshya-live.mp4" aria-label="Live with Harmonix"></video>
+                </div>
+                <figcaption>Live with Harmonix</figcaption>
+              </figure>
+              <figure>
+                <div class="still">
+                  <video
+                    controls
+                    playsinline
+                    preload="none"
+                    poster="work/harmonix.webp"
+                    src="work/harmonix.mp4"
+                    aria-label="The Marry me poster at the show"
+                  ></video>
+                </div>
+                <figcaption>From the crowd</figcaption>
+              </figure>
+              <figure>
+                <div class="still">
+                  <video
+                    controls
+                    playsinline
+                    preload="none"
+                    poster="work/marmagya.webp"
+                    src="work/marmagya.mp4"
+                    aria-label="Chaudhary at Marmagya"
+                  ></video>
+                </div>
+                <figcaption>Chaudhary · Marmagya</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+        <article class="chapter" id="modern">
+          <div class="wrap layout">
+            <div class="copy">
+              <img class="logo" loading="lazy" src="work/school.webp" alt="Modern Group of Education" />
+              <p class="label">Website, school ERP &amp; ads</p>
+              <h3>Modern Group of Education</h3>
+              <div class="scale">
+                <span><strong>1,800+</strong> students</span>
+                <span><strong>90+</strong> staff</span>
+              </div>
+              <p>I turned the school’s handwritten ledgers into an ERP that staff use to manage student records, fees, payroll and transport.</p>
+              <p>I also built the school website and now work on its ad campaigns.</p>
+              <div class="proof"><a href="https://www.modernedugrp.in">Visit the school website</a></div>
+            </div>
+            <div class="media console">
+              <a class="display" href="work/safe-erp-4.webp" data-photo="safe-erp-4" data-caption="Transport dashboard" aria-label="Enlarge Transport dashboard">
+                <img src="work/safe-erp-4.webp" alt="Transport dashboard" loading="lazy" />
+              </a>
+              <div class="screens" aria-label="ERP screenshots">
+                <a href="work/safe-erp-4.webp" data-screen="4" aria-current="true">Transport</a>
+                <a href="work/safe-erp-2.webp" data-screen="2">Alumni</a>
+                <a href="work/safe-erp-3.webp" data-screen="3">Finance</a>
+                <a href="work/erp-1.webp" data-screen="1">Sign-in</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="chapter" id="kathesar">
+          <div class="wrap layout">
+            <div class="copy">
+              <p class="label">Writer · April–June 2026</p>
+              <h3 lang="raj">कथेसर</h3>
+              <p>
+                My first byline was in my mother tongue. I reviewed <i>Lagmat</i> for <i>Kathesar</i>, a
+                Rajasthani literary quarterly. The author shared the review with a note of thanks.
+              </p>
+              <div class="proof">
+                <a href="work/kathesar.pdf">Read my piece</a
+                ><a href="https://www.instagram.com/stories/highlights/18110246087366839/">Instagram story</a
+                ><a href="https://www.facebook.com/share/p/19xXqpxC8u/">Joint Secretary’s appreciation</a>
+              </div>
+            </div>
+            <div class="media scrapbook">
+              <button data-photo="kathesar" data-caption="My copy of Kathesar">
+                <img loading="lazy" src="work/kathesar.webp" alt="My issue of Kathesar" />
+              </button>
+              <button data-photo="fb" data-caption="My review as shared by the author">
+                <img loading="lazy" src="work/fb.webp" alt="The published review" />
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="chapter" id="raj-unnati">
+          <div class="wrap layout">
+            <div class="copy">
+              <p class="label">Policy research · IIM Sambalpur</p>
+              <h3>RAJ-UNNATI</h3>
+              <p>
+                I saw the name in a newspaper and wrote to Rajasthan’s Chief Secretary. He pointed me to the
+                Planning Department, where I got the data for my analysis and ten recommendations.
+              </p>
+              <p>
+                After my presentation, Chief Secretary V. Srinivas congratulated me on LinkedIn and asked for
+                a copy.
+              </p>
+              <div class="proof">
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7471555227687534592/"
+                  >Original LinkedIn post</a
+                ><button data-photo="post" data-caption="The research story">Post screenshot</button>
+              </div>
+            </div>
+            <div class="media scrapbook">
+              <button data-photo="linkedin" data-caption="Presenting RAJ-UNNATI at IIM Sambalpur">
+                <img loading="lazy" src="work/linkedin.webp" alt="Lakshya presenting his analysis" />
+              </button>
+              <button data-photo="comment" data-caption="V. Srinivas’s comment">
+                <img loading="lazy" src="work/comment.webp" alt="Appreciation from V. Srinivas" />
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="chapter" id="rajvaani">
+          <div class="wrap layout">
+            <div class="copy">
+              <p class="label">First prize · Seva First Innovation Challenge</p>
+              <h3>RajVaani</h3>
+              <p>
+                I presented RajVaani to the Collector and won first prize at the district level in 2026. The
+                Government of Rajasthan organised the challenge through iStart Rajasthan.
+              </p>
+              <div class="proof"><a href="work/rajavaani-certificate.pdf">View certificate</a></div>
+            </div>
+            <div class="media scrapbook">
+              <button data-photo="collector" data-caption="Presenting RajVaani to the Collector">
+                <img loading="lazy" src="work/collector.webp" alt="Presentation to the Collector" />
+              </button>
+              <button data-photo="prize" data-caption="District-level first prize">
+                <img loading="lazy" src="work/prize.webp" alt="Seva First certificate" />
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="chapter" id="rajasthan">
+          <div class="wrap layout">
+            <div class="copy">
+              <p class="label">Kuchaman City · On camera</p>
+              <h3>Rajasthan ke liye kuch bhi.</h3>
+              <p lang="hi-Latn">Baat kahin se bhi shuru ho, Rajasthan ka point nikaal hi leta hun.</p>
+              <div class="reel home-film">
+                <div class="still">
+                  <video controls playsinline preload="none" poster="work/kuchaman.webp" src="work/kuchaman.mp4" aria-label="Kuchaman City"></video>
+                </div>
+                <div class="caption"><span>Kuchaman City · 01:31</span><button data-photo="camel" data-caption="A ride in Rajasthan">My other ride ↗</button></div>
+              </div>
+            </div>
+            <div class="media duo">
+              <figure>
+                <div class="still">
+                  <video controls playsinline preload="none" poster="work/independence.webp" src="work/independence.mp4" aria-label="Independence Day"></video>
+                </div>
+                <figcaption>Independence Day</figcaption>
+              </figure>
+              <figure>
+                <div class="still">
+                  <video
+                    controls
+                    playsinline
+                    preload="none"
+                    poster="work/javaan.webp"
+                    src="work/javaan.mp4"
+                    aria-label="Javaan Charu koot mein"
+                  ></video>
+                </div>
+                <figcaption>Javaan Charu koot mein</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+      </section>
+      <section class="encore" aria-labelledby="encore-heading">
+        <div class="wrap duet">
+          <div class="ask">
+            <p class="label" lang="hi-Latn">Ek kaan mein AirPod, ek kaan mein baali.</p>
+            <h2 id="encore-heading">Will you <em>be my?</em></h2>
+            <svg viewBox="0 0 248 94" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+              <path d="M4 49Q33 89 100 80C169 71 166 20 133 37C104 52 143 119 236 8M203 13L237 6L234 39"/>
+            </svg>
+          </div>
+          <div class="baali"><img loading="lazy" src="work/baali.webp" alt="A Rajasthani woman in a red odhni wearing one AirPod and one gold baali" /></div>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="selvedge"></div>
+        <div class="wrap contact">
+          <div>
+            <p class="label">Open to marketing internships</p>
+            <h2>Chai pe baat karein?</h2>
+          </div>
+          <div class="inline">
+            <a class="action" href="mailto:lakshyakumaawat@gmail.com">Email me</a
+            ><a href="https://www.linkedin.com/in/lakshya-kumaawat/">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap foot">
+      <span>Lakshya Kumawat · IIM Sambalpur</span>
+      <button data-about>About me</button>
+      <a href="#top">Back to the desert ↑</a>
+    </footer>
+    <dialog id="about" aria-labelledby="about-heading">
+      <div class="closebar"><span>Lakshya Kumawat</span><button class="close">Close</button></div>
+      <article class="story">
+        <h2 id="about-heading">From Kuchaman City.</h2>
+        <img src="headshot.webp" alt="Lakshya Kumawat" loading="lazy" />
+        <p>
+          I’m Lakshya, a Management and Public Policy student at IIM Sambalpur. I grew up in Rajasthan, sing
+          with Harmonix and write in Rajasthani.
+        </p>
+        <p>I’m looking for a marketing internship in brand, content or e-commerce.</p>
+        <div class="inline">
+          <a href="Lakshya-Kumawat.pdf?v=6">Résumé</a><a href="mailto:lakshyakumaawat@gmail.com">Write to me</a>
+        </div>
+      </article>
+    </dialog>
+    <audio id="song" src="chokro.mp3" preload="auto" aria-label="Rajasthani Chokro · Akshat Jakhar"></audio>
+    <button id="silence" hidden>Sound off ×</button>
+    <dialog id="photo" aria-labelledby="caption">
+      <div class="closebar"><span id="caption"></span><div class="viewer-actions"><a id="full-image" target="_blank" rel="noopener" href="work/safe-erp-4.webp">Full image</a><button class="close" type="button">Close</button></div></div>
+      <img id="enlarged" alt="" />
+    </dialog>
+  </body>
+</html>
