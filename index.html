@@ -15,8 +15,13 @@
     <link rel="stylesheet" href="base.css?v=6" />
     <link rel="stylesheet" href="theme.css?v=6" />
     <link rel="stylesheet" href="projects.css?v=7" />
+    <link rel="icon" href="portrait.jpg" />
+    <link rel="stylesheet" href="ghoomar.css" />
+    <link rel="preload" as="image" href="work/turns.webp" />
+    <link rel="preload" as="image" href="work/sawaari.webp" />
+    <script defer src="ghoomar.js"></script>
     <script defer src="gallery.js?v=7"></script>
-    <script defer src="interact.js?v=7"></script>
+    <script defer src="portfolio-v8.js"></script>
   </head>
   <body id="top">
     <main>
@@ -36,19 +41,20 @@
         <div class="wrap scene">
           <div class="intro">
             <p class="place">Kuchaman City, Rajasthan</p>
+            <p class="roles"><b>Seeking internships</b> in brand marketing,<br /> content strategy &amp; e-commerce.</p>
             <h1 id="greeting" lang="raj"><span>खम्मा</span> <span>घणी</span></h1>
             <div class="joke" lang="hi-Latn">
               <p>Meri Shaadi nhi hui Hai!!!</p>
               <p>Paani ke bina khud mar jayenge<br />aapko pyaasa kabhi nhi marne denge.</p>
             </div>
             <div class="intro-links">
-              <button class="play" id="chokro" aria-label="Play Rajasthani Chokro">
-                <i aria-hidden="true"></i><span>Rajasthani Chokro</span>
+              <button class="play" id="ghoomar" aria-label="Play Ghoomar and watch Lakshya dance">
+                <i aria-hidden="true"></i><span>Play Ghoomar</span>
               </button>
               <a href="#work">My work <span aria-hidden="true">↓</span></a>
             </div>
           </div>
-          <button id="ride" aria-pressed="false" aria-label="Tap the camel to switch between day and night">
+          <button id="ride" aria-pressed="false" aria-label="Tap the camel to start Ghoomar">
             <span class="halo" aria-hidden="true"></span>
             <img
               src="lakshya-rider.webp"
@@ -57,7 +63,8 @@
               width="1190"
               height="1322"
             />
-            <span class="hint" aria-hidden="true">Tap me!</span>
+            <canvas id="dancer" aria-hidden="true" hidden></canvas>
+            <span class="hint" aria-hidden="true">Tap to dance!</span>
           </button>
         </div>
         <div class="selvedge" aria-hidden="true"></div>
@@ -65,14 +72,16 @@
       <section id="work" class="folio" aria-labelledby="menu-title">
         <header class="wrap menu-head">
           <h2 id="menu-title">What’s on <em>my plate?</em></h2>
-          <nav class="index" aria-label="Choose a project">
-            <a href="#srijan">Srijan Ek Soch</a>
-            <a href="#harmonix">Harmonix</a>
-            <a href="#modern">Modern Group</a>
-            <a href="#kathesar">Kathesar</a>
-            <a href="#raj-unnati">RAJ-UNNATI</a>
-            <a href="#rajvaani">RajVaani</a>
-            <a href="#rajasthan">Rajasthan ke liye</a>
+          <nav class="thali" aria-label="Choose a project">
+            <img src="work/thali.webp" loading="lazy" width="1254" height="1254" alt="A brass thali with dal, baati, churma, raita, chutney, papad and fresh salad" />
+            <svg class="arrows" aria-hidden="true" width="100%" height="100%"></svg>
+            <a href="#srijan" data-food="32,20">Srijan Ek Soch<small>Documentary</small></a>
+            <a href="#harmonix" data-food="64,20">Harmonix<small>Live music</small></a>
+            <a href="#modern" data-food="33,41">Modern Group<small>School ERP &amp; ads</small></a>
+            <a href="#kathesar" data-food="82,46">Kathesar<small>Writing</small></a>
+            <a href="#raj-unnati" data-food="17,59">RAJ-UNNATI<small>Policy research</small></a>
+            <a href="#rajvaani" data-food="79,73">RajVaani<small>Innovation</small></a>
+            <a href="#rajasthan" data-food="42,82">Rajasthan ke liye<small>On camera</small></a>
           </nav>
         </header>
         <div class="trail" aria-hidden="true">
@@ -123,7 +132,6 @@
             <div class="copy">
               <p class="label">Live music · IIM Sambalpur</p>
               <h3>Harmonix</h3>
-              <p>I went on stage to sing. Someone in the crowd brought a “Marry me” poster.</p>
               <p>
                 I sing and coordinate rehearsals and shows for our institute’s official band. I’ve been
                 performing since 2017, with more than 50 cultural events across Rajasthan.
@@ -134,25 +142,12 @@
                 >
               </div>
             </div>
-            <div class="media duo trio">
+            <div class="media duo">
               <figure>
                 <div class="still">
                   <video controls playsinline preload="none" poster="work/lakshya-live.webp" src="work/lakshya-live.mp4" aria-label="Live with Harmonix"></video>
                 </div>
                 <figcaption>Live with Harmonix</figcaption>
-              </figure>
-              <figure>
-                <div class="still">
-                  <video
-                    controls
-                    playsinline
-                    preload="none"
-                    poster="work/harmonix.webp"
-                    src="work/harmonix.mp4"
-                    aria-label="The Marry me poster at the show"
-                  ></video>
-                </div>
-                <figcaption>From the crowd</figcaption>
               </figure>
               <figure>
                 <div class="still">
@@ -204,21 +199,45 @@
               <h3 lang="raj">कथेसर</h3>
               <p>
                 My first byline was in my mother tongue. I reviewed <i>Lagmat</i> for <i>Kathesar</i>, a
-                Rajasthani literary quarterly. The author shared the review with a note of thanks.
+                Rajasthani literary quarterly.
               </p>
-              <div class="proof">
-                <a href="work/kathesar.pdf">Read my piece</a
-                ><a href="https://www.instagram.com/stories/highlights/18110246087366839/">Instagram story</a
-                ><a href="https://www.facebook.com/share/p/19xXqpxC8u/">Joint Secretary’s appreciation</a>
+              <a class="recognition" href="https://www.facebook.com/share/p/19xXqpxC8u/" target="_blank" rel="noopener">
+                <span class="award" aria-hidden="true">✦</span>
+                <span><strong>Appreciation from the Joint Secretary</strong>
+                <small>Government of Rajasthan</small>
+                <u>Read the Facebook post</u></span>
+              </a>
+              <div class="proof reading">
+                <a href="work/kathesar.pdf">Read my review</a>
+                <a href="https://lnkd.in/e3a8Uq9x">Buy issue 57</a>
+                <a href="https://kathesar.org/">Kathesar website</a>
+                <a href="https://www.instagram.com/stories/highlights/18110246087366839/">Instagram story</a>
+                <button data-photo="kathesar" data-caption="My copy of Kathesar">My copy</button>
               </div>
             </div>
-            <div class="media scrapbook">
-              <button data-photo="kathesar" data-caption="My copy of Kathesar">
-                <img loading="lazy" src="work/kathesar.webp" alt="My issue of Kathesar" />
-              </button>
-              <button data-photo="fb" data-caption="My review as shared by the author">
-                <img loading="lazy" src="work/fb.webp" alt="The published review" />
-              </button>
+            <div class="media library">
+              <div class="book">
+                <button class="leaf rightpage" data-photo="katha-3" data-caption="Kathesar · Page 61"><img src="work/katha-3.webp" loading="lazy" alt="Enlarge page 61" /></button>
+                <div class="leaf inside">
+                  <button class="recto" data-photo="katha-1" data-caption="Lakshya Kumawat · Page 59"><img src="work/katha-1.webp" loading="lazy" alt="Enlarge my byline on page 59" /></button>
+                  <button class="verso" data-photo="katha-2" data-caption="Kathesar · Page 60"><img src="work/katha-2.webp" loading="lazy" alt="Enlarge page 60" /></button>
+                </div>
+                <div class="leaf jacket">
+                  <button class="recto" id="open-issue" aria-label="Open Kathesar"><img src="work/katha-0.webp" loading="lazy" alt="Kathesar, issue 57" /></button>
+                  <div class="verso titlepage">
+                    <small>कथेसर · ५७</small>
+                    <span class="floret" aria-hidden="true">✥</span>
+                    <b lang="raj">संबंधां, संस्कारां अर स्मृतियां रो जीवतो संसार</b>
+                    <span lang="raj">लक्ष्य कुमावत</span>
+                    <small>pp. 59 – 61</small>
+                  </div>
+                </div>
+              </div>
+              <div class="pages">
+                <button id="book-back" aria-label="Previous spread">←</button>
+                <span aria-live="polite" id="page-label">Issue 57</span>
+                <button id="book-next" aria-label="Next spread">→</button>
+              </div>
             </div>
           </div>
         </article>
@@ -309,23 +328,23 @@
           </div>
         </article>
       </section>
-      <section class="encore" aria-labelledby="encore-heading">
+      <section class="encore" id="baali" aria-labelledby="encore-heading">
         <div class="wrap duet">
           <div class="ask">
             <p class="label" lang="hi-Latn">Ek kaan mein AirPod, ek kaan mein baali.</p>
             <h2 id="encore-heading">Will you <em>be my?</em></h2>
-            <svg viewBox="0 0 248 94" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+            <svg width="220" height="84" viewBox="0 0 248 94" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
               <path d="M4 49Q33 89 100 80C169 71 166 20 133 37C104 52 143 119 236 8M203 13L237 6L234 39"/>
             </svg>
           </div>
-          <div class="baali"><img loading="lazy" src="work/baali.webp" alt="A Rajasthani woman in a red odhni wearing one AirPod and one gold baali" /></div>
+          <div class="baali"><img loading="lazy" src="work/bahu.webp" alt="A faceless Rajasthani character in a red odhni wearing one AirPod and one gold baali" /></div>
         </div>
       </section>
       <section id="contact">
         <div class="selvedge"></div>
         <div class="wrap contact">
           <div>
-            <p class="label">Open to marketing internships</p>
+            <p class="label">Open to collaborations</p>
             <h2>Chai pe baat karein?</h2>
           </div>
           <div class="inline">
@@ -349,14 +368,14 @@
           I’m Lakshya, a Management and Public Policy student at IIM Sambalpur. I grew up in Rajasthan, sing
           with Harmonix and write in Rajasthani.
         </p>
-        <p>I’m looking for a marketing internship in brand, content or e-commerce.</p>
+        <p>I’m looking for internships in brand marketing, content strategy and e-commerce.</p>
         <div class="inline">
           <a href="Lakshya-Kumawat.pdf?v=6">Résumé</a><a href="mailto:lakshyakumaawat@gmail.com">Write to me</a>
         </div>
       </article>
     </dialog>
-    <audio id="song" src="chokro.mp3" preload="auto" aria-label="Rajasthani Chokro · Akshat Jakhar"></audio>
-    <button id="silence" hidden>Sound off ×</button>
+    <audio id="song" src="ghoomar.m4a" preload="auto" aria-label="Ghoomar"></audio>
+    <button id="silence" hidden>Stop Ghoomar ×</button>
     <dialog id="photo" aria-labelledby="caption">
       <div class="closebar"><span id="caption"></span><div class="viewer-actions"><a id="full-image" target="_blank" rel="noopener" href="work/safe-erp-4.webp">Full image</a><button class="close" type="button">Close</button></div></div>
       <img id="enlarged" alt="" />
