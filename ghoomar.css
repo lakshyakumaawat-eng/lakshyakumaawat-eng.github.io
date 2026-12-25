@@ -140,3 +140,22 @@
 @media(prefers-reduced-motion:reduce){
   .thali img,.thali path,.library *{animation:none!important;transition:none!important;}
 }
+
+/* Education */
+#education{background:#521c15;color:#ffe9bb;padding:clamp(30px,4vw,62px) 0 clamp(36px,4.7vw,72px)}
+#education header{display:flex;align-items:center;gap:20px;color:#ffcf7c}
+#education h2{font-size:clamp(40px,4.2vw,68px);color:#fff1cf}
+#education header:after{content:"";height:1px;background:#ffce7d66;flex:1}
+#education ol{padding:0;list-style:none;margin:clamp(25px,3vw,45px) 0 0;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:3vw}
+#education li{display:flex;align-items:center;gap:clamp(14px,1.4vw,24px)}
+#education li>img,#education li>b{width:clamp(72px,6.9vw,108px);aspect-ratio:1;height:auto;flex:none;border-radius:50%;background:white;padding:clamp(10px,1vw,16px);object-fit:contain;outline:1px solid #e4ab61;outline-offset:4px}
+#education li>b{background:#ffde96;color:#732414;display:grid;place-items:center;font:normal clamp(34px,3.4vw,50px)/1.15 Dev,serif}
+#education li span{display:block;color:#ffc674;text-transform:uppercase;letter-spacing:.09em;font-size:clamp(11px,.83vw,13px);font-weight:600}
+#education h3{font:600 clamp(25px,2vw,33px)/1.02 Title,Georgia,serif;letter-spacing:-.02em;margin:.25em 0}
+#education p{font-size:clamp(14px,1.07vw,17px);line-height:1.35;color:#fff1d4}
+@media(max-width:1040px){
+ #education ol{grid-template-columns:1fr;gap:26px}
+ #education li{gap:24px}
+ #education li>img,#education li>b{width:clamp(62px,16vw,82px)}
+ #education h3{font-size:clamp(23px,5vw,29px)}
+}
