@@ -160,3 +160,23 @@
  #education li>img{width:clamp(62px,16vw,82px)}
  #education h3{font-size:clamp(23px,5vw,29px)}
 }
+
+/* Kathputli threads and the next chapter */
+.puppet-strings{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;color:#774a29;z-index:1;opacity:.7}
+.puppet-strings path{stroke-width:3;vector-effect:non-scaling-stroke;stroke-width:1.15px}
+.night .puppet-strings{color:#ffda8f;opacity:.85}
+#ride.performing .puppet-strings{visibility:hidden}
+.baali-wrap{align-self:end;display:grid;justify-items:center;position:relative;min-width:0}
+.baali-wrap .baali{width:100%}
+.next-chapter{position:relative;text-align:center;width:100%;padding:12px 0 24px;color:#ffdc98;z-index:1;background:#851832}
+.next-chapter .label{margin:0 0 5px;color:#ffc55a;font-size:12px;letter-spacing:.12em}
+.next-chapter p:last-child{margin:0;font:700 clamp(22px,2.25vw,36px)/1.05 Title,Georgia,serif;text-wrap:balance}
+#education{scroll-margin-top:12px}
+@media(max-width:650px){
+ .nav{justify-content:center}
+ .nav .links{display:flex;justify-content:center;width:100%;margin:0;gap:clamp(10px,4vw,22px);flex-wrap:nowrap}
+ .nav .links button{display:inline-block}
+ .baali-wrap .baali{width:82%}
+ .next-chapter{padding:10px 0 28px}
+ .ask svg{bottom:-30%}
+}
