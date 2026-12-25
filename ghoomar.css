@@ -148,14 +148,15 @@
 #education header:after{content:"";height:1px;background:#ffce7d66;flex:1}
 #education ol{padding:0;list-style:none;margin:clamp(25px,3vw,45px) 0 0;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:3vw}
 #education li{display:flex;align-items:center;gap:clamp(14px,1.4vw,24px)}
-#education li>img,#education li>b{width:clamp(72px,6.9vw,108px);aspect-ratio:1;height:auto;flex:none;border-radius:50%;background:white;padding:clamp(10px,1vw,16px);object-fit:contain;outline:1px solid #e4ab61;outline-offset:4px}
-#education li>b{background:#ffde96;color:#732414;display:grid;place-items:center;font:normal clamp(34px,3.4vw,50px)/1.15 Dev,serif}
+#education li>img{width:clamp(72px,6.9vw,108px);aspect-ratio:1;height:auto;flex:none;border-radius:50%;background:white;padding:clamp(10px,1vw,16px);object-fit:contain;outline:1px solid #e4ab61;outline-offset:4px}
+#education li>img.gurukul{padding:0}
+#education strong{display:block;margin-top:7px;color:#ffcf7c;font-size:clamp(17px,1.35vw,22px);line-height:1.2;font-variant-numeric:tabular-nums}
 #education li span{display:block;color:#ffc674;text-transform:uppercase;letter-spacing:.09em;font-size:clamp(11px,.83vw,13px);font-weight:600}
 #education h3{font:600 clamp(25px,2vw,33px)/1.02 Title,Georgia,serif;letter-spacing:-.02em;margin:.25em 0}
 #education p{font-size:clamp(14px,1.07vw,17px);line-height:1.35;color:#fff1d4}
 @media(max-width:1040px){
  #education ol{grid-template-columns:1fr;gap:26px}
  #education li{gap:24px}
- #education li>img,#education li>b{width:clamp(62px,16vw,82px)}
+ #education li>img{width:clamp(62px,16vw,82px)}
  #education h3{font-size:clamp(23px,5vw,29px)}
 }
